@@ -1,0 +1,108 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.48in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=*, itemsep=1pt, topsep=1pt}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{5pt}{2pt}
+
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{2pt}
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{1pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{%
+  \vspace{2pt}
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+  \end{tabular*}\vspace{1pt}
+}
+
+\begin{document}
+
+\AddToShipoutPictureFG*{%
+  \AtPageUpperLeft{%
+    \raisebox{-1.35in}[0pt][0pt]{\hspace{0.48in}\includegraphics[width=2.2cm]{tiago_photo.png}}%
+  }%
+}
+
+\begin{center}
+    {\Huge \textbf{Tiago Silva}} \\
+    \vspace{3pt}
+    Matosinhos, Porto \; | \; +351 916 407 437 \; | \;
+    \href{mailto:tiagopedrososilva@gmail.com}{tiagopedrososilva@gmail.com} \\
+    \vspace{2pt}
+    \href{https://www.linkedin.com/in/tiagoops25}{LinkedIn} \; | \;
+    \href{https://github.com/tisimo}{GitHub}
+\end{center}
+\vspace{0.45cm}
+
+\section{Professional Summary}
+Software Engineering student at ISEP focused on full-stack and backend development, with an ongoing internship at Only High IQ building internal backoffice tooling for the company's application ecosystem. Strong foundation in server-side architecture, data integrity, and agile delivery, with interests in cybersecurity, AI, and complex software systems.
+
+\section{Technical Skills}
+\textbf{Programming Languages:} Java, JavaScript/TypeScript, C, Python, C\#/.NET, SQL \\
+\textbf{Frontend:} React, Vue.js, HTML, TypeScript \\
+\textbf{Backend \& Databases:} Node.js/Express, REST APIs, C\#/.NET, SQL \\
+\textbf{Tools \& Practices:} Git, Jira, UML, Agile/Scrum, Requirements Analysis \\
+\textbf{Languages:} Portuguese (Native), English (C1)
+
+\section{Soft Skills}
+Communication, adaptability, time management, teamwork, persistence, critical thinking, and proactive learning.
+
+\section{Work Experience}
+\resumeSubheading{Only High IQ}{2026 -- Present}{Software Engineer Intern}{Porto, Portugal}
+\begin{itemize}
+    \item Developing an internal backoffice platform for the Only High IQ application ecosystem, centralizing product operations and helping teams monitor users, content, transactions, and administrative workflows.
+    \item Contributing across the full stack by connecting frontend screens with backend services and database-driven business logic, with focus on maintainability, data integrity, and scalable product operations.
+\end{itemize}
+
+\section{Projects}
+\resumeProjectHeading{Dock Management System \; | \; Full-Stack Solution}{Sep 2025 -- Jan 2026}
+\begin{itemize}
+    \item Developed a system for intelligent port logistics, orchestrating vessel scheduling, cargo operations, and resource planning through modular REST services and a reactive Vue.js frontend.
+    \item Integrated live data and 3D visualization with scheduling optimization, secure IAM, and business continuity mechanisms, delivered through three agile sprints.
+\end{itemize}
+
+\section{Education}
+\resumeSubheading{Instituto Superior de Engenharia do Porto (ISEP)}{Sep 2023 -- Jul 2026}{Bachelor's Degree, Informatics Engineering}{Porto, Portugal}
+
+\section{Extracurricular Activities}
+\resumeSubheading{PEJ Escola}{2021 -- 2022}{School Delegate}{Portugal}
+\begin{itemize}
+    \item Completed a research programme and workshop focused on global issues, teamwork, communication, and English debate.
+\end{itemize}
+
+\resumeSubheading{School's European Club}{2022 -- 2023}{Member}{Portugal}
+\begin{itemize}
+    \item Helped organize team-building, soft-skill learning, and interactive school events, including PEJ Escola activities.
+\end{itemize}
+
+\resumeSubheading{School Student Association}{2022 -- 2023}{Board Member}{Portugal}
+\begin{itemize}
+    \item Supported event organization, student feedback collection, budgeting decisions, and coordination with clubs.
+\end{itemize}
+
+\resumeSubheading{Handball}{2016 -- Present}{Federated Handball / aeISEP Handball Team}{Portugal}
+\begin{itemize}
+    \item Played federated handball from 2016 to 2022 and currently participate in the aeISEP team.
+\end{itemize}
+
+\end{document}
