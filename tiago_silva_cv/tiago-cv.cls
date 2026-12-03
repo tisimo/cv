@@ -5,7 +5,7 @@
 \RequirePackage[utf8]{inputenc}
 \RequirePackage[T1]{fontenc}
 \RequirePackage{lmodern}
-\RequirePackage[a4paper,margin=1.22cm]{geometry}
+\RequirePackage[a4paper,margin=1.0cm]{geometry}
 \RequirePackage[hidelinks]{hyperref}
 \RequirePackage{titlesec}
 \RequirePackage{enumitem}
@@ -16,11 +16,11 @@
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\setlist[itemize]{leftmargin=*, itemsep=1pt, topsep=1pt}
+\setlist[itemize]{leftmargin=*, itemsep=0pt, parsep=0pt, topsep=1pt}
 \pagenumbering{gobble}
 
 \titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
-\titlespacing{\section}{0pt}{5pt}{2pt}
+\titlespacing{\section}{0pt}{3pt}{2pt}
 
 \makeatletter
 \newcommand*{\cvname}[1]{\def\@cvname{#1}}
@@ -58,7 +58,7 @@
     \end{minipage}
     & {} \\
   \end{tabularx}
-  \vspace{0.45cm}
+  \vspace{0.2cm}
 }
 \makeatother
 
@@ -77,6 +77,11 @@
   \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
     \textbf{#1} & #2 \\
   \end{tabular*}\vspace{1pt}
+}
+
+% One-line entry: bold name, italic role, date on the right.
+\newcommand{\cvoneline}[3]{%
+  \par\vspace{2pt}\noindent\textbf{#1} \; | \; \textit{#2}\hfill\mbox{#3}\par
 }
 
 \endinput
