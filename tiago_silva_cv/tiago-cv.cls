@@ -14,6 +14,14 @@
 \RequirePackage{graphicx}
 \RequirePackage{etoolbox}
 
+% ATS: map glyphs to Unicode so extracted text (bullets, accents) is correct,
+% and never hyphenate, so parsers do not read split words.
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
+
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlist[itemize]{leftmargin=*, itemsep=0pt, parsep=0pt, topsep=1pt}
