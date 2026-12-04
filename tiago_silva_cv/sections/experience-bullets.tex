@@ -1,12 +1,17 @@
 % Library of experience bullets. Each variant (main-*.tex) picks the ones it
 % shows and in which order. Change a bullet here and every variant gets it.
+% Public repository: no client names, internal product names, values or URLs.
+% Numbers are rounded down (orders of magnitude), never estimated.
 
 % --- CPCEcho (SmartLabs), Software Developer, Oct 2026 -- Present ---
-\newcommand{\bCpcEcommerce}{\item Spearheaded the backend development of a robust B2B eCommerce platform (Node.js 24, NestJS, TypeScript), handling complex bidirectional ERP integrations with idempotency strategies for thousands of orders and documents.}
-\newcommand{\bCpcDocker}{\item Architected multi-stage, security-hardened Dockerfiles (distroless) and designed zero-downtime Azure DevOps pipelines. Implemented self-hosted Linux agents and automated DB migrations using Flyway.}
-\newcommand{\bCpcFrota}{\item Engineered `FROTA', a mobile-first fleet management web app from scratch (React frontend, Python/FastAPI backend), implementing offline capabilities via IndexedDB and optimizing PDF generation to reduce file sizes by 7x.}
-\newcommand{\bCpcMagnet}{\item Deployed and configured a 6-microservice architecture (MAGNET) on-premises for enterprise clients, managing Docker networks, PostgreSQL, MongoDB, and Mirth Connect integrations.}
-\newcommand{\bCpcAi}{\item Pioneered the integration of AI-assisted workflows within the team, building an internal skills marketplace that automated PR code reviews and QA processes in Azure DevOps.}
+\newcommand{\bCpcPlatform}{\item Lead developer of a B2B ordering platform (customer portal, back office, 8-language website; NestJS, Next.js, PostgreSQL) with 800+ automated tests (Jest, PGlite) and 140+ Flyway migrations.}
+\newcommand{\bCpcErp}{\item Built the bidirectional ERP integration (orders, stock, order statuses, financial documents) with queued retries and idempotent batches, validated against 1,000+ real orders and 3,000+ documents.}
+\newcommand{\bCpcAuth}{\item Implemented authentication with MFA, trusted devices, database-backed JWT sessions and lockout after 5 failed attempts; closed a flaw that revealed correct passwords on locked accounts.}
+\newcommand{\bCpcDocker}{\item Built distroless multi-stage Docker images and Azure DevOps YAML pipelines (Azure Container Registry, dev/QA/prod with approvals), backing up the database before every automated Flyway migration.}
+\newcommand{\bCpcMagnet}{\item Installed a 6-microservice industrial data platform on a client's on-premises Linux VM (Docker, PostgreSQL/TimescaleDB, MongoDB, Mirth Connect) with 7 self-hosted Azure DevOps agents for parallel deploys.}
+\newcommand{\bCpcFrota}{\item Sole developer of a mobile-first fleet management app (React, Python/FastAPI, 120+ pytest tests) integrated with Zoho CRM and Microsoft Entra ID sign-in; cut generated PDF size 7x with adaptive compression to fit CRM upload limits.}
+\newcommand{\bCpcAi}{\item Built the team's shared AI automation marketplace on Azure DevOps (automated PR review, environment setup, QA checks), distributed to the whole team with automatic updates.}
+\newcommand{\bCpcSmtp}{\item Built an SMTP settings module with an outbox queue, retries, STARTTLS/TLS and AES-256-GCM-encrypted credentials; scanned services with Semgrep, Trivy and Gitleaks.}
 
 \newcommand{\cpcHeading}{\cvsubheading{CPCEcho (SmartLabs)}{Oct 2026 -- Present}{Software Developer}{Porto, Portugal}}
 
