@@ -1,0 +1,44 @@
+% CV variant: DevOps / CI/CD / Cloud. Main target profile.
+\documentclass[10pt]{tiago-cv}
+
+\input{cv-contact}
+\input{sections/experience-bullets}
+\input{sections/project-blocks}
+
+\hypersetup{
+  pdftitle={Tiago Silva CV - DevOps},
+  pdfauthor={Tiago Silva},
+  pdfkeywords={DevOps, CI/CD, Docker, Azure DevOps, Jenkins, Ansible, Linux, Node.js, NestJS, PostgreSQL, ISEP}
+}
+
+\begin{document}
+
+\makecvheader
+
+\input{variants/devops/summary}
+\input{variants/devops/skills}
+
+\cvsection{Work Experience}
+
+\cpcHeading
+\begin{itemize}
+  \bCpcDocker
+  \bCpcMagnet
+  \bCpcEcommerce
+  \bCpcAi
+\end{itemize}
+
+\ohiqHeading
+\begin{itemize}
+  \bOhiqRbac
+  \bOhiqKyc
+\end{itemize}
+
+\cvsection{Projects}
+\projCicd
+\projInfra
+
+\input{sections/education}
+\input{sections/extracurricular-activities}
+
+\end{document}

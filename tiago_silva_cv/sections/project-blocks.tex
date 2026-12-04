@@ -1,0 +1,34 @@
+% Library of project entries. Each variant (main-*.tex) picks the ones it shows.
+% MSc work was done in a team of two: describe only what Tiago did, or say "team".
+
+% BSc project.
+\newcommand{\projDock}{%
+\cvprojectheading{Dock Management System \; | \; Full-Stack Solution}{Sep 2025 -- Jan 2026}
+\begin{itemize}
+  \item Developed a system for intelligent port logistics, orchestrating vessel scheduling, cargo operations, and resource planning through modular REST services and a reactive Vue.js frontend.
+  \item Integrated live data and 3D visualization with scheduling optimization, secure IAM, and business continuity mechanisms, delivered through three agile sprints.
+\end{itemize}}
+
+% MSc, Systems Configuration & Management: CI/CD assignment (Nov 2026).
+\newcommand{\projCicd}{%
+\cvprojectheading{CI/CD Pipeline for a Spring Boot Service \; | \; Jenkins, Docker, GitHub Actions}{Nov 2026}
+\begin{itemize}
+  \item Built a Jenkins multibranch pipeline that tests the service, pushes its Docker image to Docker Hub and deploys it to a Vagrant VM; team of two, with Ansible blue/green deployment and rollback.
+  \item Re-implemented the pipeline in GitHub Actions on a self-hosted runner, with registry credentials kept in repository secrets.
+\end{itemize}}
+
+% MSc, Systems Configuration & Management: Vagrant, Ansible and Docker assignments (Oct -- Nov 2026).
+\newcommand{\projInfra}{%
+\cvprojectheading{Infrastructure as Code \; | \; Vagrant, Ansible, Docker}{Oct -- Nov 2026}
+\begin{itemize}
+  \item Provisioned 4 VMs (database, app, proxy, Ansible control node) with Vagrant and idempotent Ansible roles: per-service ufw rules, key-only SSH, Nginx reverse proxy, PAM password and lockout policies.
+  \item Containerized a Java application with multi-stage Dockerfiles (image cut from 1.09 GB to 408 MB) and BuildKit secret mounts, run with Docker Compose behind an unprivileged Nginx proxy.
+\end{itemize}}
+
+% MSc, Information Systems Security: traffic analysis and AAA labs (Oct 2026).
+\newcommand{\projSecLabs}{%
+\cvprojectheading{Network Security Labs \; | \; Wireshark, TACACS+, Docker}{Oct 2026}
+\begin{itemize}
+  \item Analysed packet captures in Wireshark: recovered cleartext Telnet credentials and the data they exposed, and identified a SQL Slammer worm packet, with mitigations for each case.
+  \item Ran a TACACS+ server in Docker, captured its authentication traffic and recovered the shared key by offline cracking, showing why weak keys break TACACS+ confidentiality.
+\end{itemize}}

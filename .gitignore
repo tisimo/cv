@@ -1,0 +1,14 @@
+# Private context (personal details that must not go to this public repository).
+CONTEXTO-PRIVADO.md
+
+# LaTeX build output.
+tiago_silva_cv/build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Editors.
+.vscode/

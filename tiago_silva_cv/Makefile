@@ -1,13 +1,13 @@
-.PHONY: all main.pdf clean clean-all
+.PHONY: all clean
 
-all: main.pdf
+# Builds the three CV variants into build/ (Linux/macOS; on Windows use compile-pdf.ps1,
+# which also checks that each one is 1 page and copies the PDFs to the repository root).
+VARIANTS := fullstack devops security
 
-main.pdf: main.tex tiago-cv.cls sections/*.tex assets/tiago_photo.png
-	latexmk -r latexmk.rc -outdir=build -auxdir=build -pdf -pdflatex="pdflatex -interaction=nonstopmode" -use-make main.tex
-	@-mv ./build/main.pdf ./ 2>/dev/null
+all: $(VARIANTS:%=build/main-%.pdf)
+
+build/main-%.pdf: main-%.tex cv-contact.tex tiago-cv.cls sections/*.tex variants/%/*.tex assets/tiago_photo.png
+	latexmk -r latexmk.rc -outdir=build -auxdir=build -pdf -pdflatex="pdflatex -interaction=nonstopmode" $<
 
 clean:
-	latexmk -r latexmk.rc -outdir=build -auxdir=build -C
-
-clean-all: clean
 	@-rm -rf ./build 2>/dev/null
