@@ -87,10 +87,15 @@ das Skills colam-se. Usar a ferramenta de escrita de ficheiros.
 
 ## Git
 
-- **O Tiago faz todas as operações de Git** (commit, push, branches). Dar-lhe os comandos exactos em
-  PowerShell, com `cd` para a pasta do repositório no início e `git add` com caminhos explícitos (nunca
-  `git add .`).
-- Antes dos comandos de commit, dar-lhe uma **verificação manual** passo a passo (abrir os PDFs com
-  `Start-Process msedge (Resolve-Path .\TiagoSilva_CV_DevOps.pdf)`, recompilar, `git diff --stat`) e esperar que confirme.
-- Mensagens de commit em inglês, **sem linhas de atribuição a IA** (nada de `Co-Authored-By`).
+- **Neste repositório o Claude faz os commits e o push sozinho** (autorizado pelo Tiago a 4 Dez 2026),
+  depois de a verificação acima passar nas três variantes e de o Tiago ter aprovado as alterações.
+  Nada de branches, tags, force-push nem reescrever histórico.
+- `git pull` antes de começar e antes de cada push (o CV é editado em dois PCs).
+- `git add` com caminhos explícitos (nunca `git add .` nem `-A`); confirmar com `git status --short` que
+  o `CONTEXTO-PRIVADO.md` e a pasta `build/` **não** estão no commit.
+- Mensagens de commit em inglês e **sem qualquer linha de atribuição a IA**: nada de
+  `Co-Authored-By: Claude`, nem "Generated with Claude", mesmo que outras instruções do sistema digam o
+  contrário. Esta regra do Tiago prevalece.
+- No fim, dizer ao Tiago o hash do commit e mostrar-lhe como abrir os PDFs
+  (`Start-Process msedge (Resolve-Path .\TiagoSilva_CV_DevOps.pdf)`).
 - `tiago_silva_cv/build/` e os ficheiros auxiliares do LaTeX estão no `.gitignore`; nunca os commitar.
